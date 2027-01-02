@@ -201,11 +201,11 @@ importers:
         specifier: ^3.4.1
         version: 3.7.8
       '@fontsource-variable/hedvig-letters-serif':
-        specifier: ^5.2.6
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.1
       '@fontsource/fira-mono':
-        specifier: ^5.2.6
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.1
       '@tailwindcss/vite':
         specifier: ^4.1.18
         version: 4.3.5(vite@8.4.6(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -840,11 +840,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/hedvig-letters-serif@5.3.2':
-    resolution: {integrity: sha512-S7wX4jwivQpAM3GdRKE/7tRJdlQd98h3E0qWcZewr3oL7pPrwmtZDLEZHJbqS8XZafktrQJEKJkm5jLO8nUUvw==}
+  '@fontsource-variable/hedvig-letters-serif@6.0.1':
+    resolution: {integrity: sha512-XwThf2CcsPkqQKHwdUmn/rjitLdVQ8S7KsjL9PVJIP1k3yXMh7nBbDE7xHWV76gjuK4kv7pH94/5mcppoG365Q==}
 
-  '@fontsource/fira-mono@5.3.1':
-    resolution: {integrity: sha512-RQ+cZ3Os9Qh7TQGZJbB8DWik5KaBOdD06IwY6W3SDcdfKL0gT0akCZ7Ly81xrq4O0Hl3Y9HMUXx+h4DwEAABEg==}
+  '@fontsource/fira-mono@6.0.1':
+    resolution: {integrity: sha512-41S+0CEYwJcGwj9Pz9NGTwczfUCLV4Y6n9SN+V2ViWLARBXJe77zEicATRE2XO5kT7nO07smPALc8ZoVgfiXQA==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -4065,9 +4065,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/hedvig-letters-serif@5.3.2': {}
+  '@fontsource-variable/hedvig-letters-serif@6.0.1': {}
 
-  '@fontsource/fira-mono@5.3.1': {}
+  '@fontsource/fira-mono@6.0.1': {}
 
   '@img/colour@1.1.0':
     optional: true
